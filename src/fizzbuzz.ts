@@ -1,3 +1,6 @@
+
+fizzBuzz()
+
 // 1~100までの数値に対してFizzBuzzの出力を行う
 function fizzBuzz() {
   for (var i = 1; i <= 100; i++) {
@@ -13,4 +16,3 @@ function fizzBuzz() {
   }
 }
 
-fizzBuzz()
